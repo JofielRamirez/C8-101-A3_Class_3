@@ -116,7 +116,7 @@ fun main() {
     println(result)
     println(addNumbers(4, 5))
 
-    //Challenge 7
+    //Challenge 6
     favMovie("Puss in Boots 2")
     greetings("Jofiel")
     println(multiplication(2, 3, 2))
