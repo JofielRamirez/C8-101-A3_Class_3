@@ -23,6 +23,7 @@ fun main() {
     println("Total unique colors: ${colors.size}")
 
     //Challenge 1
+    println("Challenge 1")
     val hobbies = setOf(
         "Reading",
         "Cooking",
@@ -49,6 +50,7 @@ fun main() {
     println("Student major: ${student["major"]}")
 
     //Challenge 2
+    println("Challenge 2")
     val capitals = mapOf(
         "USA" to "Washington D.C.",
         "Mexico" to "Mexico City",
@@ -62,6 +64,7 @@ fun main() {
     }
 
     //Challenge 3
+    println("Challenge 3")
     val favApps = listOf("Tiktok", "Youtube", "Instagram", "Facebook", "WhatsApp")
     val favMovies = setOf("UP", "Cars", "Spiderman 3", "Cars", "Spiderman 3", "Joker")
     val myInfo = mapOf(
@@ -85,6 +88,7 @@ fun main() {
     }
 
     //Challenge 4
+    println("Challenge 4")
     val movies = listOf("Puss in Boots 2", "Wall-e", "Spiderman", "Avengers", "The Lion King")
     for (movie in movies) {
         println(movie)
@@ -93,22 +97,19 @@ fun main() {
     println("The last movie of the list is ${movies[movies.size - 1]}")
 
     //Challenge 5 Mutable list
+    println("Challenge 5")
     val favFoods = mutableListOf("Pizza", "Spaghetti", "Boneless", "Fries", "Burguer")
-    for (food in favFoods) {
-        println("$food ")
-    }
+        println("$favFoods")
+
     favFoods.add("Tacos")
-    for (food in favFoods) {
-        println("$food ")
-    }
+        println("$favFoods")
+
     favFoods.remove("Boneless")
-    for (food in favFoods) {
-        println("$food ")
-    }
+        println("$favFoods")
+
     favFoods[3] = "Teriyaki"
-    for (food in favFoods) {
-        println("$food ")
-    }
+        println("$favFoods")
+
 
     sayHello()
     greetUser("Ana")
@@ -117,6 +118,7 @@ fun main() {
     println(addNumbers(4, 5))
 
     //Challenge 6
+    println("Challenge 6")
     favMovie("Puss in Boots 2")
     greetings("Jofiel")
     println(multiplication(2, 3, 2))
